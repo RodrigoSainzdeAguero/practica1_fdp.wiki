@@ -22,4 +22,4 @@ b)Biblioteca CLACSO "Red de bibliotecas virtuales de ciencias sociales de Améri
 
 [FUNCION COS(X)](https://www.google.com.mx/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=cos(x)+from+-2pi+to+2pi)
 
-
+4)
