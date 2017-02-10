@@ -1,7 +1,7 @@
-Sainz de Aguero Rodrigo
 Flores Ramirez Jan Ethan
 Gallardo Venegas Luis Diego
 Guzman Sainz Zinedinne
+Sainz de Aguero Rodrigo
 
 Preguntas:
 
@@ -55,3 +55,37 @@ Busque: intitle "lenguaje c" filetype: PDF La mayoría de los resultados fueron 
 Busque: intitle "lenguaje c" intext: microprocesador A diferencia de Google Académico aquí sí se mostraron resultados aunque no todos incluyeron "lenguaje c" como parte del título
 
 Busque: intitle "lenguaje c" filetype: PDF 2014..2015 A diferencia de Google Académico, aquí sí se mostraron noticias y artículos relacionados al tema, aunque no todos incluyeron "lenguaje c" como parte del título
+
+7)Utiliza Google para obtener la gráfica de una funcion x^3+y^33.......
+ 
+Respuesta:
+
+Para hacer la gráfica basta con poner la función en el buscador tal cual, y especificar sus parámetros si es que los tiene, para poner el símbolo de potencia "^" fue necesario buscar en "codigo ascii" los comandos necesarios en el teclado para que saliera. La gráfica x^3+y^33 era una grafica en 3D con colores, la cuela tenia una forma parecida a la de una "s2 acostada donde te marcaba de donde a donde iban las "x" y las "y" y nos permitia modificar la escala al gusto.
+
+[Grafica x^3+y^33(https://www.google.com.mx/search?q=x%5E3%2By%5E33&oq=x%5E3%2By%5E33&aqs=chrome..69i57.1021j0j8&sourceid=chrome&ie=UTF-8)
+
+Se graficó otra grafica distinta con la funcion "x^2 +2" la cual en este caso se representaba en 2D.
+
+[Grafica propuesta](https://www.google.com.mx/search?q=x%5E3%2By%5E33&oq=x%5E3%2By%5E33&aqs=chrome..69i57.1021j0j8&sourceid=chrome&ie=UTF-8#q=x%5E2+%2B2)
+
+8) Realice las siguientes conversiones, dentro de la barra de busqueda de Google.
+ 
+Respuesta:
+
+Para hacer las conversiones necesarias solo fue necesario escribir la cantidad deseada y escribir a que unidad se queria pasar. Google te da en que unidad se trabaja (Masa, tiempo...) y la respectiva transformación.
+
+-10 libras a kg:                 10 libras= 4.53592 kilogramos
+-15 Grados centigrados a kelvin: 15 Grados centigrados= 288.15 kelvin   
+-1 Milla a pulgadas:             1 Milla= 63360 pulgadas
+-50 metros cúbicos a litros:     50 metros cúbicos= 50000 litros
+
+9) ¿Qué es GitHub?
+
+Respuesta:
+
+GitHub es una plataforma de desarrollo colaborativo de software para alojar proyectos utilizando el sistema de control de versiones Git. Sirve para alojar tu repositorio de código y te brinda herramientas muy útiles para el trabajo en equipo, dentro de un proyecto. Además de eso, puedes contribuir a mejorar el software de los demás. Para poder alcanzar esta meta, GitHub provee de funcionalidades para hacer un fork y solicitar pulls.
+
+10) Incluya unas conclusiones grupales para la práctica.
+
+Como conclusión podemos decir que las computadoras son una herramienta muy importante para todo ingeniero ya que nos permite y nos facilita hacer múltiples actividades, como por ejemplo hacer transformaciones de unidades, hacer gráficas de funciones, etc. Por otra parte Google nos permite buscar cualquier cosa que necesitemos, como realizar visitas virtuales a museos, buscar imágenes, etc. Pero a la hora de buscar información verídica y revisada es preferible usar Google Academic, en donde especialistas suben información totalmente confiable.
+ 
