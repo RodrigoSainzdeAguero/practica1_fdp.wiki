@@ -25,6 +25,7 @@ b)Biblioteca CLACSO "Red de bibliotecas virtuales de ciencias sociales de Améri
 4)
 
 5)Utilizar el motor de Google académico...
+
 Busque: "lenguaje" Hubo muchos resultados con contenidos diferentes pero todos contienen al lenguaje como parte del tema
 
 Busque: define: lenguaje Aparecieron casi los mismos resultados. Apareció un PDF en el cual se explica a fondo y se da la definición de lenguaje (Según los títulos y subtítulos que se observaron) Los demás eran libros que el buscador del laboratorio no permitió descargar
