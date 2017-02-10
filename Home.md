@@ -62,7 +62,7 @@ Respuesta:
 
 Para hacer la gráfica basta con poner la función en el buscador tal cual, y especificar sus parámetros si es que los tiene, para poner el símbolo de potencia "^" fue necesario buscar en "codigo ascii" los comandos necesarios en el teclado para que saliera. La gráfica x^3+y^33 era una grafica en 3D con colores, la cuela tenia una forma parecida a la de una "s2 acostada donde te marcaba de donde a donde iban las "x" y las "y" y nos permitia modificar la escala al gusto.
 
-[Grafica x^3+y^33(https://www.google.com.mx/search?q=x%5E3%2By%5E33&oq=x%5E3%2By%5E33&aqs=chrome..69i57.1021j0j8&sourceid=chrome&ie=UTF-8)
+[Grafica x^3+y^33](https://www.google.com.mx/search?q=x%5E3%2By%5E33&oq=x%5E3%2By%5E33&aqs=chrome..69i57.1021j0j8&sourceid=chrome&ie=UTF-8)
 
 Se graficó otra grafica distinta con la funcion "x^2 +2" la cual en este caso se representaba en 2D.
 
