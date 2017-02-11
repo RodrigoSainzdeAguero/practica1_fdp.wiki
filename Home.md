@@ -25,7 +25,18 @@ b)Biblioteca CLACSO "Red de bibliotecas virtuales de ciencias sociales de Améri
 
 [FUNCION COS(X)](https://www.google.com.mx/webhp?sourceid=chrome-instant&ion=1&espv=2&ie=UTF-8#q=cos(x)+from+-2pi+to+2pi)
 
-4)
+4)visita el paseo virtual del instituto nacional de antropología e historia ...
+
+Primer paso: abres el navegador 
+
+Segundo paso :tecleas” instituto nacional de antropología e historia paseo virtual “ y le das clic en la primera opción paseo virtual -INAH
+
+tercer paso : después de darle clic ,entraras al portas de la pagina del INAH ,donde te la introducción general de las vistas que tiene y salas que visitaras 
+
+Cuarto paso .-después d leer la introducción ,en la parte inferior de la página web se encuentra una barra  de  menú donde en unas de sus opciones se encuentra las instrucciones para saber como usar el navegador 
+
+Quinto paso :al lado de las instrucciones se encuentra la opción de “recorrido virtual ,le das clic e posteriormente inicias el recorrido virtual en el  vestíbulo ,después la fuente de paraguas en el patio central y por ultimo la sala maya donde en el transcurso del recorrido te salen videos con la explicación de la escultura que estas viendo  y también en algunas puedes usar el zoom  
+
 
 5)Utilizar el motor de Google académico...
 
@@ -58,6 +69,10 @@ Busque: intitle "lenguaje c" filetype: PDF La mayoría de los resultados fueron 
 Busque: intitle "lenguaje c" intext: microprocesador A diferencia de Google Académico aquí sí se mostraron resultados aunque no todos incluyeron "lenguaje c" como parte del título
 
 Busque: intitle "lenguaje c" filetype: PDF 2014..2015 A diferencia de Google Académico, aquí sí se mostraron noticias y artículos relacionados al tema, aunque no todos incluyeron "lenguaje c" como parte del título
+
+6)ingresa a la pagina …
+Me gusto mucho por que puedes ir leyendo información de las esculturas y te puedes ir moviendo tu solo con toda la tranquilidad del mundo ,lo único malo es que no puedes hacer zoom a las esculturas  para poderlas ver bien 
+
 
 7)Utiliza Google para obtener la gráfica de una funcion x^3+y^33.......
  
